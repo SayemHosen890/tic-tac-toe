@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #8aa4aa;
+    text-align: center;
+}
+.msg-container{
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.hide{
+    display: none;
+}
+.msg{
+    font-size: 28px;
+    color: #292727;
+    font-weight: bold;
+    margin-top: 20px;
+}
+.new-game{
+    padding: 10px 20px;
+    margin: 5px 10px;
+    font-size: 20px;
+    background-color: #dad7cd;
+    color: rgb(26, 16, 16);
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+.game{
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 45px;
+    border: none;
+}
+.box{
+    width: 130px;
+    height: 130px;
+    background-color: #e9f5db;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 48px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, transform 0.2s;
+}
+main h2{
+    /* margin-top: 20px; */
+    color: #292727;
+    margin-top: 10px;
+}
+.reset-btn{
+    padding: 10px 20px;
+    /* margin-bottom: 15px; */
+    font-size: 20px;
+    background-color: #dad7cd;
+    color: rgb(26, 16, 16);
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
